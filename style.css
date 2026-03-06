@@ -1,0 +1,161 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url(./cd9f3d6a-0272-415b-b923-f063108513f6.jpeg);
+  color: rgb(255, 255, 255);
+}
+
+img {
+  color: orangered;
+}
+
+header {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 30px;
+}
+
+nav {
+  display: flex;
+  gap: 100px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+}
+
+#search {
+  background-color: none;
+  width: 260px;
+  height: 31px;
+  display: flex;
+  justify-content: space-around;
+  border: 1px solid rgb(238, 135, 98);
+  border-radius: 3px;
+}
+
+#search input {
+  background-color: black;
+  border: none;
+  padding: none;
+  outline: none;
+}
+
+#search #but {
+  border-top: 0px;
+  border-bottom: 0px;
+  border-left: 0px;
+  border-right: 0px;
+  width: 300px;
+  outline: none;
+  background-color: orangered;
+  color: white;
+  border-radius: 1px;
+}
+
+#but:hover {
+  cursor: pointer;
+  background-color: rgb(0, 0, 0);
+}
+
+main {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 50px;
+  margin-left: 50px;
+  margin-right: 50px;
+}
+
+span {
+  color: orangered;
+  font-size: 40p;
+}
+
+.pack {
+  display: flex;
+  flex-direction: column;
+  width: 600px;
+  height: 400px;
+}
+
+::placeholder {
+  color: white;
+  font-size: medium;
+  padding-left: 5px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  background-color: black;
+  width: 350px;
+  height: 430px;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+h2 {
+  background-color: white;
+  color: orangered;
+  text-align: center;
+  border-radius: 5px;
+  margin-bottom: 40px;
+  padding: 8px;
+}
+
+.user {
+  margin-bottom: 50px;
+  background: none;
+  border-top: 0px;
+  border-left: 0px;
+  border-right: 0px;
+}
+
+button {
+  background-color: orangered;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+button:hover {
+  cursor: pointer;
+  background-color: white;
+}
+
+.p1 {
+  text-align: center;
+}
+
+.p1 a {
+  text-decoration: none;
+  color: orangered;
+}
+
+.social {
+  display: flex;
+  justify-content: space-around;
+}
+
+.social a {
+  text-decoration: none;
+  color: white;
+}
+
+footer {
+  text-align: center;
+  color: orangered;
+  width: 200px;
+  background-color: black;
+  margin-left: 600px;
+}
+
+./*.......Responsiveness web design .....*/
+
+@media screen {
+  
+}
